@@ -69,7 +69,8 @@ Max Latitude: -71.914627
 Min Longitude: 40.5
 Max Longitude: 44.985409
 
-![Screenshot 2025-03-05 224243](https://github.com/user-attachments/assets/1394f033-fe7d-480d-a304-bddf0d395fa8)
+![Screenshot 2025-03-05 225835](https://github.com/user-attachments/assets/42aa6099-332a-41f5-baf7-5e6afd58ccf3)
+
 
 ## 6. What is the average overall computed trip distance? (You should use Haversine Distance)
 
