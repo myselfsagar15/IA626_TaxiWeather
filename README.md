@@ -74,6 +74,7 @@ Max Longitude: 44.985409
 Average Trip Distance: 4.849 KM
 
 a)  Draw a histogram of the trip distances binned anyway you see fit.
+![](relative/path/to/Screenshot 2025-03-05 222859.png)
 
 
 ## 7. What are the distinct values for each field? (If applicable)
