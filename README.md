@@ -69,6 +69,8 @@ Max Latitude: -71.914627
 Min Longitude: 40.5
 Max Longitude: 44.985409
 
+![Screenshot 2025-03-05 224243](https://github.com/user-attachments/assets/1394f033-fe7d-480d-a304-bddf0d395fa8)
+
 ## 6. What is the average overall computed trip distance? (You should use Haversine Distance)
 
 Average Trip Distance: 4.849 KM
@@ -91,10 +93,14 @@ Trip Distance (Miles): Min = 0.0, Max = 100.0
 
 ## 9. Create a chart which shows the average number of passengers each hour of the day. (X-axis should have 24 hours)
 
+![Screenshot 2025-03-05 223019](https://github.com/user-attachments/assets/67f6e797-5bd2-473e-b06a-e984de05fc5a)
+
 
 ## 10. Create a new CSV file which has only one out of every thousand rows.
 
 File Created: snap_data.csv
 
 ## 11. Repeat step 9 with the reduced dataset and compare the two charts.
+
+![Screenshot 2025-03-05 223118](https://github.com/user-attachments/assets/c81c23d7-6252-467a-ad96-9dfc3e75c75d)
 
